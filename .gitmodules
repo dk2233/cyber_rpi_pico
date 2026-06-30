@@ -1,0 +1,3 @@
+[submodule "libs/wolfSSL"]
+	path = libs/wolfSSL
+	url = git@github.com:wolfSSL/wolfssl.git
